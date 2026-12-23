@@ -7,6 +7,8 @@ for i in range(rows):
     for j in range(col):
         x=int(input("Enter the value: "))
         tee.append(x)
-for emc in range(rows):
+    array.append(tee)
+for erc in range(rows):
     for j in range(col):
-        print(array[emc])
+        print(array[erc][j],end=" ")
+    print("\n")
